@@ -7839,6 +7839,8 @@
     "Zhipu GLM": "Zhipu GLM",
     "Zhipu V4": "Zhipu V4",
     "Zoom": "Zoom",
-    "开天大模型": "KTAPI"
+    "开天大模型": "KTAPI",
+    "Plugin routes": "Plugin routes",
+    "{{on}} of {{total}} on": "{{on}} of {{total}} on"
   }
 }

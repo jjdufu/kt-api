@@ -7839,6 +7839,8 @@
     "Zhipu GLM": "智谱GLM",
     "Zhipu V4": "智谱 V4",
     "Zoom": "缩放",
-    "开天大模型": "开天大模型"
+    "开天大模型": "开天大模型",
+    "Plugin routes": "插件路由",
+    "{{on}} of {{total}} on": "已开启 {{on}}/{{total}}"
   }
 }
