@@ -1,5 +1,45 @@
 # Changelog
 
+## [0.0.28](https://github.com/jjdufu/kt-api/compare/v0.0.27...v0.0.28) (2026-12-02)
+
+
+### Features
+
+* **hailuo:** 支持 MiniMax-H3-Max 及其独立的时长、分辨率和用量配置 ([#8453](https://github.com/jjdufu/kt-api/issues/8453)) ([d9a806c](https://github.com/jjdufu/kt-api/commit/d9a806cf0b695aef19f384c01780125c6845bf47))
+* **plugins:** 支持批量更新已安装的市场插件 ([c672fa4](https://github.com/jjdufu/kt-api/commit/c672fa4bf715e8087a43b39f2df84f8498d150ee))
+* **plugins:** 放宽插件响应和 JSON 克隆的大小限制 ([61c93d8](https://github.com/jjdufu/kt-api/commit/61c93d889dda4f88949533f336410894bfec83ce))
+* **plugin:** 提供商插件的路由可按渠道配置开关（enabled_by） ([#8478](https://github.com/jjdufu/kt-api/issues/8478)) ([145f078](https://github.com/jjdufu/kt-api/commit/145f07894ff1623ee2a1b11ac1406b57b356c400))
+* **plugin:** 插件渠道可按渠道开关提供商插件的路由 ([#8482](https://github.com/jjdufu/kt-api/issues/8482)) ([e33bdcd](https://github.com/jjdufu/kt-api/commit/e33bdcd6b792f05f49b4e84216a175a0681d4ab6))
+* **pricing:** 模型广场支持推荐顺序和按用量排序 ([d53921f](https://github.com/jjdufu/kt-api/commit/d53921f419e917e6f3da3cc12c36dc58bf3506bf))
+* **relay:** 路由转换器支持 OpenAI Responses 转 Anthropic Messages ([#8465](https://github.com/jjdufu/kt-api/issues/8465)) ([c536b96](https://github.com/jjdufu/kt-api/commit/c536b96733b223cf42f783799c0d86a9606e1a65))
+
+
+### Bug Fixes
+
+* **auth:** 密码重置与登录按存储邮箱精确匹配，重置令牌一次性消费 ([3ef482d](https://github.com/jjdufu/kt-api/commit/3ef482dca5c1915940c4edc612f98c742bd1d96b))
+* **billing:** 在结算时封顶订阅用量而不是拒绝超额 ([#8523](https://github.com/jjdufu/kt-api/issues/8523)) ([a72c894](https://github.com/jjdufu/kt-api/commit/a72c8944eeaa7537f0a7f0a77a017e12023a1a5d))
+* **channels:** 启用火山引擎上游模型发现 ([#8306](https://github.com/jjdufu/kt-api/issues/8306)) ([6306f36](https://github.com/jjdufu/kt-api/commit/6306f36c12e9062c974d55938b1f9abca5e9b2df))
+* **claude:** 将 output_tokens_details.thinking_tokens 映射为 reasoning_tokens ([#8431](https://github.com/jjdufu/kt-api/issues/8431)) ([4c9a935](https://github.com/jjdufu/kt-api/commit/4c9a9357b89457039d8eb79a445a9fed9e987faa))
+* **gemini:** 仅在专用终止分片中发出流式 finish_reason ([#8522](https://github.com/jjdufu/kt-api/issues/8522)) ([30519e5](https://github.com/jjdufu/kt-api/commit/30519e509583995da703ac65c3b5be57ea72fdff))
+* **gemini:** 缺少 usage 时按长度而不是按图片计费音频 inlineData ([#8193](https://github.com/jjdufu/kt-api/issues/8193)) ([e41b16a](https://github.com/jjdufu/kt-api/commit/e41b16a855a71c45759036ee5738af32cc095860))
+* **groups:** 匿名请求公开分组接口时跳过用户分组查询 ([#8461](https://github.com/jjdufu/kt-api/issues/8461)) ([#8463](https://github.com/jjdufu/kt-api/issues/8463)) ([b9f49a3](https://github.com/jjdufu/kt-api/commit/b9f49a3866c54ee49b39fe915e26f6c8b5dfb10a))
+* **middleware:** 已取消的 Redis 限流检查以 499 中止 ([#8512](https://github.com/jjdufu/kt-api/issues/8512)) ([8e8df2c](https://github.com/jjdufu/kt-api/commit/8e8df2ceade5ef1e54839318e23ae644c5a2f215))
+* **models:** 打开排序弹窗时再读取系统选项 ([#8454](https://github.com/jjdufu/kt-api/issues/8454)) ([a8ee9a2](https://github.com/jjdufu/kt-api/commit/a8ee9a20eb3f6a6241a61f8d4284b2739ecb92b3))
+* **openai:** 在首个非空流式输出上记录首字时间 ([#8531](https://github.com/jjdufu/kt-api/issues/8531)) ([a4d8831](https://github.com/jjdufu/kt-api/commit/a4d88312a5d004a54f914760097c109416d8d608))
+* **pluginkit:** 单独构建时使用仓库内的 relaykit ([#8477](https://github.com/jjdufu/kt-api/issues/8477)) ([bbbe70b](https://github.com/jjdufu/kt-api/commit/bbbe70bbb23507082fdf872b810fe8325d910ab7))
+* **pricing:** 按阶梯展示价格同步中的上游表达式 ([f5d7e8b](https://github.com/jjdufu/kt-api/commit/f5d7e8b8173cbf363eab9e43b3896fd8a09116e4))
+* **relaykit:** 在由 chat usage 构造的 Gemini usageMetadata 中报告缓存 token ([#8333](https://github.com/jjdufu/kt-api/issues/8333)) ([c70bc93](https://github.com/jjdufu/kt-api/commit/c70bc937bd28093000685cd779581d91fc07cf7b))
+* **relaykit:** 展平 Claude input_schema 顶层的 oneOf/anyOf/allOf ([#8476](https://github.com/jjdufu/kt-api/issues/8476)) ([9c6d701](https://github.com/jjdufu/kt-api/commit/9c6d701c33adef66189796d56c3e66bdc2447eef))
+* **relay:** 去掉 ClaudeChunkData 数据帧末尾的换行 ([#8474](https://github.com/jjdufu/kt-api/issues/8474)) ([d0be883](https://github.com/jjdufu/kt-api/commit/d0be88310b4a57bf5266d0ce1f2760613b80aa95))
+* **relay:** 模型在所有可用分组中都不存在时返回 404 ([#8480](https://github.com/jjdufu/kt-api/issues/8480)) ([83d96de](https://github.com/jjdufu/kt-api/commit/83d96de898366b8e26b2b833863d4d35afd34f8d))
+* **relay:** 规范化 /pg/ playground 路径以便路由匹配 ([#8534](https://github.com/jjdufu/kt-api/issues/8534)) ([6da6da6](https://github.com/jjdufu/kt-api/commit/6da6da689a9a47e95b4969b8d1f504199d3d3966))
+* **task:** 通过 status 索引查找未完成任务 ([#8529](https://github.com/jjdufu/kt-api/issues/8529)) ([598f11c](https://github.com/jjdufu/kt-api/commit/598f11c828a1bd83f0121b04beaacea9e585c724))
+
+
+### Reverts
+
+* 撤销「提供商插件的路由可按渠道配置开关（enabled_by）」 ([#8479](https://github.com/jjdufu/kt-api/issues/8479)) ([61a30d8](https://github.com/jjdufu/kt-api/commit/61a30d86310778c285e195d28cbec95142235eca))
+
 ## [0.0.27](https://github.com/jjdufu/kt-api/compare/v0.0.26...v0.0.27) (2026-11-23)
 
 
