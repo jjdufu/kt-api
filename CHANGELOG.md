@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.0.29](https://github.com/jjdufu/kt-api/compare/v0.0.28...v0.0.29) (2026-12-07)
+
+
+### Bug Fixes
+
+* **relay:** Claude 流开始输出后不再换渠道重试，上游 error 转给客户端 ([#8550](https://github.com/jjdufu/kt-api/issues/8550)) ([297dc2d](https://github.com/jjdufu/kt-api/commit/297dc2dd32e29128bf0ef45f704e8d0e15a4c356))
+* **web:** 自定义页脚 HTML 改走 HtmlContent 消毒渲染 ([#8558](https://github.com/jjdufu/kt-api/issues/8558)) ([fa3652c](https://github.com/jjdufu/kt-api/commit/fa3652cf38428dbfcf30b729972a83f48e26fbe1))
+
 ## [0.0.28](https://github.com/jjdufu/kt-api/compare/v0.0.27...v0.0.28) (2026-12-02)
 
 
