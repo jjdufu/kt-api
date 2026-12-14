@@ -1,5 +1,36 @@
 # Changelog
 
+## [0.0.30](https://github.com/jjdufu/kt-api/compare/v0.0.29...v0.0.30) (2026-12-14)
+
+
+### Features
+
+* **alibaba:** 阿里任务插件新增 happywan 视频模型 ([#8578](https://github.com/jjdufu/kt-api/issues/8578)) ([933aff1](https://github.com/jjdufu/kt-api/commit/933aff1b2d47ae258f00c5ee10c0fe3b3d74890a))
+* **channel:** 渠道级开关：无输出的失败不收费 ([49d9310](https://github.com/jjdufu/kt-api/commit/49d931072e3cc5e4ccb7d7ef0de54f12f0422c5b))
+* **openai:** gpt-6.3-astra 的 token 上限与采样参数按其他 GPT-6 模型处理 ([#8613](https://github.com/jjdufu/kt-api/issues/8613)) ([5bb12e2](https://github.com/jjdufu/kt-api/commit/5bb12e29540146a6fc1951ff645b7a5f7d4cee5b))
+* **plugins:** 支持只读 GET 路由，查询可用模型和上游资源 ([#8616](https://github.com/jjdufu/kt-api/issues/8616)) ([da8cafd](https://github.com/jjdufu/kt-api/commit/da8cafd311cda7725560f0e094f86643b7b390f7))
+* **vidu:** 任务结果和产物优先使用带水印的视频地址 ([#8447](https://github.com/jjdufu/kt-api/issues/8447)) ([70d4e94](https://github.com/jjdufu/kt-api/commit/70d4e94ab97a107d8d1e5ff3cf959f2a4890d7dc))
+* **web:** API 密钥支持一键导入 AstrLink ([21b711e](https://github.com/jjdufu/kt-api/commit/21b711eaa0eee7bb767005bb86960fd6d543c73f))
+
+
+### Bug Fixes
+
+* **auth:** 账号邮件受设置约束，并防止邮箱枚举 ([22ba954](https://github.com/jjdufu/kt-api/commit/22ba954ad949ccdad911bc2ec79adb26db2da802))
+* **deps:** brotli 升级到 v1.2.7，修复 CVE-2026-111497 ([#8262](https://github.com/jjdufu/kt-api/issues/8262)) ([d94a717](https://github.com/jjdufu/kt-api/commit/d94a71789ab296c0158c4bff5f50c7a7fd881725))
+* **deps:** 修补 Go、前端和 Electron 依赖，稳定 SQLite 结算测试 ([#8621](https://github.com/jjdufu/kt-api/issues/8621)) ([00b1905](https://github.com/jjdufu/kt-api/commit/00b19059d374c3f07499309a4f9d62aca85c6cd1))
+* **errors:** API 响应和已存诊断信息中脱敏网络细节 ([f0e19c9](https://github.com/jjdufu/kt-api/commit/f0e19c9e6c352e77217bd8d60e1cde90c9148fde))
+* **i18n:** 俄语和越南语用量日志表头区分 Timing 与 Time ([#8571](https://github.com/jjdufu/kt-api/issues/8571)) ([fb37218](https://github.com/jjdufu/kt-api/commit/fb372188855947bb31f67fee748dcd4aa3f87e29))
+* **i18n:** 修正简繁中文和日文的 image 词条 ([#8498](https://github.com/jjdufu/kt-api/issues/8498)) ([36d8e56](https://github.com/jjdufu/kt-api/commit/36d8e56402a36a562897b1ce94c20d4897296821))
+* **logs:** 个人用量统计按登录用户 ID 过滤 ([74636c7](https://github.com/jjdufu/kt-api/commit/74636c7c7d103c195a86c6f05f09d288f131b035))
+* **notify:** 低额度提醒按结算后的钱包余额判断 ([#8537](https://github.com/jjdufu/kt-api/issues/8537)) ([6c36a97](https://github.com/jjdufu/kt-api/commit/6c36a9714c2f9a634fa7aba3a7a8e6a7be8c6189))
+* **payment:** Stripe 订单更新绑定到服务端创建的 Checkout Session ([153c9fc](https://github.com/jjdufu/kt-api/commit/153c9fcee3adb4a11ba13621a3d0c63a124eb694))
+* **plugins:** 豆包插件在 OpenAI 视频协议上声明草稿任务依赖 ([#7547](https://github.com/jjdufu/kt-api/issues/7547)) ([fe755c6](https://github.com/jjdufu/kt-api/commit/fe755c684bcf36d0b7bca2c96bce6bb8ddf5bc7e))
+* **relay:** Claude 与 Bedrock 流式的重试和计费以已送达的输出为准 ([54402f6](https://github.com/jjdufu/kt-api/commit/54402f6a9bd54406bf9defd9787f72caef66a034))
+* **relaykit:** Chat Completions 与 Responses 互转支持 OpenAI custom tools ([#8520](https://github.com/jjdufu/kt-api/issues/8520)) ([b8bab03](https://github.com/jjdufu/kt-api/commit/b8bab0389d2520a2ab2f4d934951a1fba76a2517))
+* **relay:** 高级自定义渠道改写原生 Gemini 流式 URL ([#8602](https://github.com/jjdufu/kt-api/issues/8602)) ([c4add7c](https://github.com/jjdufu/kt-api/commit/c4add7c96b81ef8bcadc723396adc24ab9b7439a))
+* **security:** 对外错误信息与诊断数据脱敏网络和数据库细节 ([1fe29c5](https://github.com/jjdufu/kt-api/commit/1fe29c5d40a4885e5d325cc1f994402a45d48fe4))
+* **web:** 价格同步保留分页，并澄清控制台设置文案 ([#8623](https://github.com/jjdufu/kt-api/issues/8623)) ([10a241e](https://github.com/jjdufu/kt-api/commit/10a241ee155205200b50110eaf774a8d6d07342f))
+
 ## [0.0.29](https://github.com/jjdufu/kt-api/compare/v0.0.28...v0.0.29) (2026-12-07)
 
 
