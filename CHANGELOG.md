@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.0.31](https://github.com/jjdufu/kt-api/compare/v0.0.30...v0.0.31) (2026-12-17)
+
+
+### Features
+
+* **plugins:** 任务插件路由支持收集缺失 ID、结构化传递上游错误与前置原生错误渲染 ([#8434](https://github.com/jjdufu/kt-api/issues/8434)) ([3413b7f](https://github.com/jjdufu/kt-api/commit/3413b7f2e5e11e9d31b2d40a497a43caa4d7853a))
+* **plugins:** 支持配置插件并发数、挂起上限与空闲 VM 池容量 ([d40a00a](https://github.com/jjdufu/kt-api/commit/d40a00a9b94bcde69780d6f7fddf732d91ef2772))
+
+
+### Bug Fixes
+
+* **plugins:** 修复豆包视频单张参考图丢失和百炼图片模型映射失败 ([#8622](https://github.com/jjdufu/kt-api/issues/8622)) ([c918fda](https://github.com/jjdufu/kt-api/commit/c918fda75ca041f633e8c565a2b8cf212261bc51))
+* **relaykit:** Chat 转 Responses 时兼容扁平 custom 工具定义与 tool_choice ([0de2105](https://github.com/jjdufu/kt-api/commit/0de2105010f28902c71314e81bef1fc99df293f8))
+
 ## [0.0.30](https://github.com/jjdufu/kt-api/compare/v0.0.29...v0.0.30) (2026-12-14)
 
 
