@@ -7859,6 +7859,13 @@
     "Zhipu GLM": "Zhipu GLM",
     "Zhipu V4": "Zhipu V 4",
     "Zoom": "ズーム",
-    "开天大模型": "開天大模型"
+    "开天大模型": "開天大模型",
+    "Allow {{name}} to read inline media?": "{{name}} に埋め込みメディアの読み取りを許可しますか？",
+    "Media access granted": "メディアの読み取りを許可済み",
+    "Only grant access to trusted plugins. Access applies to test runs and requires new approval when the code changes.": "信頼できるプラグインにのみ許可してください。テスト実行時にも適用され、コードが変更されると再度許可が必要です。",
+    "Read inline media": "埋め込みメディアの読み取り",
+    "Review media access": "メディアの権限を確認",
+    "Review media access for {{plugin}} again before saving": "保存する前に {{plugin}} のメディア読み取り権限を再確認してください",
+    "This instance can read the original Base64 data of images, audio, and files in matching requests.": "このインスタンスは、条件に一致するリクエスト内の画像、音声、ファイルの元の Base64 データを読み取れます。"
   }
 }

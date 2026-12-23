@@ -7859,6 +7859,13 @@
     "Zhipu GLM": "Zhipu GLM",
     "Zhipu V4": "Zhipu V4",
     "Zoom": "Zoom",
-    "开天大模型": "KTAPI"
+    "开天大模型": "KTAPI",
+    "Allow {{name}} to read inline media?": "Cho phép {{name}} đọc nội dung đa phương tiện nhúng?",
+    "Media access granted": "Đã cấp quyền đọc nội dung đa phương tiện",
+    "Only grant access to trusted plugins. Access applies to test runs and requires new approval when the code changes.": "Chỉ cấp quyền cho plugin đáng tin cậy. Quyền này cũng áp dụng khi chạy thử và cần được cấp lại khi mã thay đổi.",
+    "Read inline media": "Đọc nội dung đa phương tiện nhúng",
+    "Review media access": "Kiểm tra quyền đọc nội dung đa phương tiện",
+    "Review media access for {{plugin}} again before saving": "Hãy kiểm tra lại quyền đọc nội dung đa phương tiện của {{plugin}} trước khi lưu",
+    "This instance can read the original Base64 data of images, audio, and files in matching requests.": "Phiên bản này có thể đọc dữ liệu Base64 gốc của hình ảnh, âm thanh và tệp trong các yêu cầu phù hợp."
   }
 }

@@ -7859,6 +7859,13 @@
     "Zhipu GLM": "Zhipu GLM",
     "Zhipu V4": "Zhipu V4",
     "Zoom": "Zoom",
-    "开天大模型": "KTAPI"
+    "开天大模型": "KTAPI",
+    "Allow {{name}} to read inline media?": "Autoriser {{name}} à lire les médias intégrés ?",
+    "Media access granted": "Accès aux médias autorisé",
+    "Only grant access to trusted plugins. Access applies to test runs and requires new approval when the code changes.": "Réservez cet accès aux plugins de confiance. Il s’applique aussi aux tests et doit être renouvelé si le code change.",
+    "Read inline media": "Lire les médias intégrés",
+    "Review media access": "Vérifier l’accès aux médias",
+    "Review media access for {{plugin}} again before saving": "Vérifiez à nouveau l’accès de {{plugin}} aux médias avant d’enregistrer",
+    "This instance can read the original Base64 data of images, audio, and files in matching requests.": "Cette instance peut lire les données Base64 d’origine des images, des fichiers audio et des autres fichiers des requêtes correspondantes."
   }
 }

@@ -7859,6 +7859,13 @@
     "Zhipu GLM": "智谱GLM",
     "Zhipu V4": "智谱 V4",
     "Zoom": "缩放",
-    "开天大模型": "开天大模型"
+    "开天大模型": "开天大模型",
+    "Allow {{name}} to read inline media?": "允许 {{name}} 读取内嵌媒体吗？",
+    "Media access granted": "已授权读取媒体",
+    "Only grant access to trusted plugins. Access applies to test runs and requires new approval when the code changes.": "请仅授权给可信的插件。此权限在试运行时也生效，插件代码变更后需重新授权。",
+    "Read inline media": "读取内嵌媒体",
+    "Review media access": "检查媒体权限",
+    "Review media access for {{plugin}} again before saving": "请重新确认 {{plugin}} 的媒体读取权限后再保存",
+    "This instance can read the original Base64 data of images, audio, and files in matching requests.": "此实例可以读取匹配请求中图片、音频和文件的原始 Base64 数据。"
   }
 }
