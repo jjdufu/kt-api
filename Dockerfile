@@ -4,6 +4,7 @@ WORKDIR /build/web
 COPY web/package.json web/bun.lock ./
 RUN bun install --frozen-lockfile
 COPY ./web ./
+COPY ./pkg/billingexpr/holiday-cn.json /build/pkg/billingexpr/holiday-cn.json
 COPY ./VERSION /build/VERSION
 RUN DISABLE_ESLINT_PLUGIN='true' VITE_REACT_APP_VERSION=$(awk '{print $1; exit}' /build/VERSION) bun run build
 
@@ -12,7 +13,7 @@ ENV GO111MODULE=on CGO_ENABLED=0 GOWORK=off
 
 ARG TARGETOS
 ARG TARGETARCH
-ENV GOOS=${TARGETOS:-linux} GOARCH=${TARGETARCH:-amd64}
+ENV GOOS=${TARGETOS:-linux} GOARCH=${TARGETARCH:-amd64} GOAMD64=v1
 ENV GOEXPERIMENT=greenteagc
 
 WORKDIR /build
