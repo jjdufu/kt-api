@@ -21,6 +21,7 @@ import { act, cleanup, renderHook } from '@testing-library/react'
 import { afterEach, expect, it } from 'vitest'
 
 import { STATUS_QUERY_KEY } from '@/lib/status-query'
+import { useAuthStore } from '@/stores/auth-store'
 import { useNotificationStore } from '@/stores/notification-store'
 
 import { useNotifications } from '../use-notifications'
@@ -32,9 +33,11 @@ afterEach(() => {
   client.clear()
   useNotificationStore.setState(useNotificationStore.getInitialState(), true)
   useNotificationStore.persist.clearStorage()
+  useAuthStore.getState().auth.reset()
 })
 
 it('clears the unread badge immediately when switching from a read notice to Timeline', () => {
+  useAuthStore.getState().auth.setUser({ id: 1, username: 'tester', role: 1 } as never)
   client.setQueryData(['notice'], { success: true, data: 'Maintenance' })
   client.setQueryData(STATUS_QUERY_KEY, {
     announcements_enabled: true,
