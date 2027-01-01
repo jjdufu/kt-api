@@ -1,5 +1,40 @@
 # Changelog
 
+## [0.0.33](https://github.com/jjdufu/kt-api/compare/v0.0.32...v0.0.33) (2027-01-01)
+
+
+### Features
+
+* **alibaba:** 阿里巴巴任务插件新增 qwen-image-3.5 模型支持 ([#8903](https://github.com/jjdufu/kt-api/issues/8903)) ([2a62ae5](https://github.com/jjdufu/kt-api/commit/2a62ae5421ab9bc8e661ac583bf07a0cc33eb9dd))
+* **dashboard:** 仪表盘新增用量趋势、排行榜与输入 Token 缓存命中率 ([#8922](https://github.com/jjdufu/kt-api/issues/8922)) ([2894ef5](https://github.com/jjdufu/kt-api/commit/2894ef548b1ce88ddf68355a58f8c59298d66fae))
+* **doubao:** 新增 BytePlus 模型名称映射支持 ([#8857](https://github.com/jjdufu/kt-api/issues/8857)) ([31d86a3](https://github.com/jjdufu/kt-api/commit/31d86a36bdef1e5cef4962217b6477f73ad9ba55))
+* **monitor:** 拆分渠道主动巡检与自动禁用恢复检查调度 ([#8909](https://github.com/jjdufu/kt-api/issues/8909)) ([3db855c](https://github.com/jjdufu/kt-api/commit/3db855cb1094b490f1032013c8a63acd9ce4db5e))
+* **plugin:** 供应商插件新增 OIDC 校验、刷新限流与转发修复 ([#8896](https://github.com/jjdufu/kt-api/issues/8896)) ([ae216ac](https://github.com/jjdufu/kt-api/commit/ae216acea673cc834318e1104ed3172d9a1cbc98))
+* **pricing:** 支持直接编辑生效费率并保留继承的模型价格 ([04fe087](https://github.com/jjdufu/kt-api/commit/04fe087853a9d52ef66982cc8ade075cec9ccfb3))
+
+
+### Bug Fixes
+
+* **billing:** 按实际服务渠道统一解析模型发现、报价与转发的任务价格 ([d6b5118](https://github.com/jjdufu/kt-api/commit/d6b5118e228bcdb41cf0907b5dbe9248c9325ac9))
+* **doubao:** 为 Seedance 2.5 放开 4k 分辨率并补充对应计费比例 ([#8856](https://github.com/jjdufu/kt-api/issues/8856)) ([86cc667](https://github.com/jjdufu/kt-api/commit/86cc66736c60b3c4b65d6ce720d44c7b1f47364d))
+* **dto:** 高级自定义渠道的 /v1/videos 路由报告为 openai-video ([#8624](https://github.com/jjdufu/kt-api/issues/8624)) ([6d211d6](https://github.com/jjdufu/kt-api/commit/6d211d6b95fc99764b49e60bd6de951e6ba0446c))
+* **gemini:** 原生请求保留请求级 cacheControl 字段 ([#8912](https://github.com/jjdufu/kt-api/issues/8912)) ([4d864eb](https://github.com/jjdufu/kt-api/commit/4d864eb38450456ea56f75cdc824de5cc8000bf1))
+* **payment:** Epay RSA 模式改为服务端下单并补齐订阅回调开关校验 ([95cb839](https://github.com/jjdufu/kt-api/commit/95cb839fa6201f2d4b66867eac07e79d9962850d))
+* **plugins:** 按模型专属路由解析定价与手动探测 ([b609037](https://github.com/jjdufu/kt-api/commit/b6090371f5b3e5cea1a0df7ed57e03e84b265e76))
+* **relaykit:** 缓冲的 Responses 转 Claude 工具参数时保留原始数字精度 ([#8743](https://github.com/jjdufu/kt-api/issues/8743)) ([9e97330](https://github.com/jjdufu/kt-api/commit/9e97330f2afd522ddfb12d2b1fe3eeff1798e3c4))
+* **relaykit:** 避免在工具调用增量中补入空类型 ([#8871](https://github.com/jjdufu/kt-api/issues/8871)) ([884dea1](https://github.com/jjdufu/kt-api/commit/884dea1b463a0855df8c50973bb8036dd6c40b13))
+* **relay:** 强化模型路径参数校验并在鉴权入口剥离 ?key= 查询凭据 ([d3ea778](https://github.com/jjdufu/kt-api/commit/d3ea7788fbde85806a44a77f045fc58c315da02e))
+* **relay:** 统一相对请求路径提取与上游基础地址拼接安全校验 ([687705b](https://github.com/jjdufu/kt-api/commit/687705b93f0fb67b7d627bde43e96afeb96a07f2))
+* **relay:** 聊天格式转换时跳过空 Claude 文本块并正确记录缓存标记状态 ([#8716](https://github.com/jjdufu/kt-api/issues/8716)) ([bd057f3](https://github.com/jjdufu/kt-api/commit/bd057f37d6d0d91d96d20c397d709790f2f37a85))
+* **security:** 验证写入完成期间保持访问令牌对话框隐藏 ([#8908](https://github.com/jjdufu/kt-api/issues/8908)) ([140c68f](https://github.com/jjdufu/kt-api/commit/140c68f51bbca8ca713b48b06b2914b65fa4994d))
+* **system-tasks:** 将无锁记录的运行中系统任务标记为失败 ([#8887](https://github.com/jjdufu/kt-api/issues/8887)) ([b7b0614](https://github.com/jjdufu/kt-api/commit/b7b0614f2ce3bc612bf061b5e071c8288f228956))
+* **web:** 展示适用价格并区分跳过的渠道测试项 ([48d5296](https://github.com/jjdufu/kt-api/commit/48d5296e33ecd975b4ddfd4629580696f2df2035))
+
+
+### Performance Improvements
+
+* **relay:** 避免 Responses 令牌估算阶段冗余拷贝内联媒体数据 ([#8910](https://github.com/jjdufu/kt-api/issues/8910)) ([856db53](https://github.com/jjdufu/kt-api/commit/856db53d09b79e33696640c19c0ba6f957f93d27))
+
 ## [0.0.32](https://github.com/jjdufu/kt-api/compare/v0.0.31...v0.0.32) (2026-12-29)
 
 
