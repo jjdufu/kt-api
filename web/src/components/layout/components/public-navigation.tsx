@@ -57,12 +57,12 @@ export function PublicNavigation({
 
   return (
     <nav className={cn('hidden items-center gap-1 md:flex', className)}>
-      {links.map((link, index) => {
+      {links.map((link) => {
         // Handle external links
         if (link.external) {
           return (
             <a
-              key={index}
+              key={link.href}
               data-slot='site-nav-link'
               href={link.href}
               target='_blank'
@@ -79,7 +79,7 @@ export function PublicNavigation({
         // Handle internal links
         return (
           <Link
-            key={index}
+            key={link.href}
             data-slot='site-nav-link'
             to={link.href}
             activeOptions={{ exact: link.href === '/' }}

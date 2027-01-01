@@ -397,6 +397,22 @@ For commercial licensing, please contact support@quantumnous.com
   .font-mono {
   text-shadow: 0 0 8px color-mix(in srgb, var(--neon-cyan) 35%, transparent);
 }
+[data-theme-preset='kt-comic']
+  [data-slot='tabs-trigger'][data-stat-key]:is(
+    [data-active],
+    [aria-selected='true']
+  )
+  :is(.text-foreground, .text-muted-foreground) {
+  color: var(--tabs-active-fg);
+}
+[data-theme-preset='kt-comic']
+  [data-slot='tabs-trigger'][data-stat-key]:is(
+    [data-active],
+    [aria-selected='true']
+  )
+  .text-muted-foreground\/85 {
+  color: color-mix(in srgb, var(--tabs-active-fg) 75%, transparent);
+}
 
 /* ── Console surfaces from upstream sync 0017 ───────────────────────── */
 /* Email provider switch (SMTP / Resend), pricing-sync rate adjustment,
